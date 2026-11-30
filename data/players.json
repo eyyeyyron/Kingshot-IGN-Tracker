@@ -1836,11 +1836,11 @@
     "ign": "riwoo",
     "originalIGN": "riwoo",
     "status": "tracking",
-    "lastChecked": "2026-11-24T22:02:05.924Z",
-    "townCenterLevel": 47,
+    "lastChecked": "2026-11-30T06:51:00.459Z",
+    "townCenterLevel": 48,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:21.954Z",
-    "updatedAt": "2026-11-24T22:02:05.925Z",
+    "updatedAt": "2026-11-30T06:51:00.460Z",
     "history": [
       {
         "updatedAt": "2026-07-19T07:51:42.427Z",
@@ -1924,15 +1924,19 @@
   },
   "293266090": {
     "fid": "293266090",
-    "ign": "J0k3R d Pris0n3r",
+    "ign": "Bigg Boss",
     "originalIGN": "JOK3R",
     "status": "tracking",
-    "lastChecked": "2026-11-29T20:04:01.215Z",
+    "lastChecked": "2026-11-30T06:51:01.208Z",
     "townCenterLevel": 55,
     "state": 1789,
     "createdAt": "2026-10-06T13:00:32.160Z",
-    "updatedAt": "2026-11-29T20:04:01.215Z",
+    "updatedAt": "2026-11-30T06:51:01.209Z",
     "history": [
+      {
+        "updatedAt": "2026-11-30T06:51:01.209Z",
+        "ign": "Bigg Boss"
+      },
       {
         "updatedAt": "2026-11-29T20:04:01.215Z",
         "ign": "J0k3R d Pris0n3r"
