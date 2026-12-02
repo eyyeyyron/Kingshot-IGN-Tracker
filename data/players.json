@@ -45,11 +45,11 @@
     "ign": "YapagacoppelNow",
     "originalIGN": "Thecamacho31",
     "status": "tracking",
-    "lastChecked": "2026-11-24T22:01:48.507Z",
-    "townCenterLevel": 47,
+    "lastChecked": "2026-12-02T10:20:28.285Z",
+    "townCenterLevel": 48,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:21.470Z",
-    "updatedAt": "2026-11-24T22:01:48.507Z",
+    "updatedAt": "2026-12-02T10:20:28.286Z",
     "history": [
       {
         "updatedAt": "2026-11-22T05:38:53.306Z",
@@ -137,11 +137,11 @@
     "ign": "Drahtesel",
     "originalIGN": "Esel",
     "status": "tracking",
-    "lastChecked": "2026-11-25T07:30:09.060Z",
-    "townCenterLevel": 49,
+    "lastChecked": "2026-12-02T10:20:29.836Z",
+    "townCenterLevel": 50,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:15.370Z",
-    "updatedAt": "2026-11-25T07:30:09.061Z",
+    "updatedAt": "2026-12-02T10:20:29.837Z",
     "history": [
       {
         "updatedAt": "2026-11-24T08:54:17.225Z",
@@ -259,15 +259,19 @@
   },
   "290530105": {
     "fid": "290530105",
-    "ign": "Nagharoth",
+    "ign": "Nagha le Hutt",
     "originalIGN": "Nagharoth#",
     "status": "tracking",
-    "lastChecked": "2026-11-08T05:01:48.973Z",
+    "lastChecked": "2026-12-02T10:20:31.054Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:19.605Z",
-    "updatedAt": "2026-11-08T05:01:48.974Z",
+    "updatedAt": "2026-12-02T10:20:31.055Z",
     "history": [
+      {
+        "updatedAt": "2026-12-02T10:20:31.055Z",
+        "ign": "Nagha le Hutt"
+      },
       {
         "updatedAt": "2026-11-08T05:01:48.974Z",
         "ign": "Nagharoth"
@@ -439,11 +443,11 @@
     "ign": "M᭄årå JåÐê ᥫ᭡",
     "originalIGN": "༺ ʟǟɖʏ ʍ ༻",
     "status": "tracking",
-    "lastChecked": "2026-12-01T01:21:49.278Z",
-    "townCenterLevel": 51,
+    "lastChecked": "2026-12-02T10:20:32.259Z",
+    "townCenterLevel": 52,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:18.494Z",
-    "updatedAt": "2026-12-01T01:21:49.279Z",
+    "updatedAt": "2026-12-02T10:20:32.259Z",
     "history": [
       {
         "updatedAt": "2026-12-01T01:21:49.279Z",
@@ -613,15 +617,19 @@
   },
   "290874773": {
     "fid": "290874773",
-    "ign": "Lotsosaurus",
+    "ign": "Lotsoranma",
     "originalIGN": "Lotso",
     "status": "tracking",
-    "lastChecked": "2026-11-20T06:12:15.962Z",
+    "lastChecked": "2026-12-02T10:20:33.469Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-08T10:44:05.621Z",
-    "updatedAt": "2026-11-20T06:12:15.963Z",
+    "updatedAt": "2026-12-02T10:20:33.469Z",
     "history": [
+      {
+        "updatedAt": "2026-12-02T10:20:33.469Z",
+        "ign": "Lotsoranma"
+      },
       {
         "updatedAt": "2026-11-20T06:12:15.963Z",
         "ign": "Lotsosaurus"
@@ -891,11 +899,11 @@
     "ign": "Doxxx",
     "originalIGN": "Doxxx",
     "status": "tracking",
-    "lastChecked": "2026-11-21T18:49:17.502Z",
-    "townCenterLevel": 46,
+    "lastChecked": "2026-12-02T10:20:35.166Z",
+    "townCenterLevel": 47,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:25.223Z",
-    "updatedAt": "2026-11-21T18:49:17.503Z",
+    "updatedAt": "2026-12-02T10:20:35.166Z",
     "history": [
       {
         "updatedAt": "2026-07-10T14:35:25.688Z",
@@ -1003,11 +1011,11 @@
     "ign": "immererster",
     "originalIGN": "immererster",
     "status": "tracking",
-    "lastChecked": "2026-10-08T18:35:33.177Z",
-    "townCenterLevel": 45,
+    "lastChecked": "2026-12-02T10:20:36.162Z",
+    "townCenterLevel": 47,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:27.322Z",
-    "updatedAt": "2026-10-08T18:35:33.177Z",
+    "updatedAt": "2026-12-02T10:20:36.162Z",
     "history": [
       {
         "updatedAt": "2026-07-10T15:06:00.951Z",
@@ -1237,15 +1245,19 @@
   },
   "291857072": {
     "fid": "291857072",
-    "ign": "Lost Coconut",
+    "ign": "Coco Fett",
     "originalIGN": "BLACK PANTHER",
     "status": "tracking",
-    "lastChecked": "2026-12-01T01:21:53.248Z",
+    "lastChecked": "2026-12-02T10:20:37.391Z",
     "townCenterLevel": 50,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:22.421Z",
-    "updatedAt": "2026-12-01T01:21:53.249Z",
+    "updatedAt": "2026-12-02T10:20:37.391Z",
     "history": [
+      {
+        "updatedAt": "2026-12-02T10:20:37.391Z",
+        "ign": "Coco Fett"
+      },
       {
         "updatedAt": "2026-11-23T06:21:14.045Z",
         "ign": "Lost Coconut"
@@ -1348,11 +1360,11 @@
     "ign": "kk333kaushik",
     "originalIGN": "kk333kaushik",
     "status": "tracking",
-    "lastChecked": "2026-11-06T05:45:56.985Z",
-    "townCenterLevel": 45,
+    "lastChecked": "2026-12-02T10:20:38.340Z",
+    "townCenterLevel": 46,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:23.701Z",
-    "updatedAt": "2026-11-06T05:45:56.986Z",
+    "updatedAt": "2026-12-02T10:20:38.341Z",
     "history": [
       {
         "updatedAt": "2026-10-06T10:11:24.168Z",
@@ -1471,15 +1483,19 @@
   },
   "292446979": {
     "fid": "292446979",
-    "ign": "༺Padmé Amidala༻",
+    "ign": "༺Vivi Amidala༻",
     "originalIGN": "_Vivi_",
     "status": "tracking",
-    "lastChecked": "2026-12-01T01:21:55.068Z",
+    "lastChecked": "2026-12-02T10:20:39.793Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:13.972Z",
-    "updatedAt": "2026-12-01T01:21:55.069Z",
+    "updatedAt": "2026-12-02T10:20:39.793Z",
     "history": [
+      {
+        "updatedAt": "2026-12-02T10:20:39.793Z",
+        "ign": "༺Vivi Amidala༻"
+      },
       {
         "updatedAt": "2026-12-01T01:21:55.069Z",
         "ign": "༺Padmé Amidala༻"
@@ -1574,15 +1590,19 @@
   },
   "292709124": {
     "fid": "292709124",
-    "ign": "༄Brook࿐",
+    "ign": "༄ɮօɖɦɨ ɮʀօօӄ࿐",
     "originalIGN": "༄Brook࿐",
     "status": "tracking",
-    "lastChecked": "2026-11-23T23:32:10.706Z",
+    "lastChecked": "2026-12-02T10:20:40.505Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-09T19:32:37.534Z",
-    "updatedAt": "2026-11-23T23:32:10.706Z",
+    "updatedAt": "2026-12-02T10:20:40.506Z",
     "history": [
+      {
+        "updatedAt": "2026-12-02T10:20:40.506Z",
+        "ign": "༄ɮօɖɦɨ ɮʀօօӄ࿐"
+      },
       {
         "updatedAt": "2026-11-23T23:32:10.706Z",
         "ign": "༄Brook࿐"
@@ -1686,11 +1706,11 @@
     "ign": "duc de la Boétie",
     "originalIGN": "duc de la Boétie",
     "status": "tracking",
-    "lastChecked": "2026-11-29T06:10:13.786Z",
-    "townCenterLevel": 49,
+    "lastChecked": "2026-12-02T10:20:41.711Z",
+    "townCenterLevel": 50,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:14.904Z",
-    "updatedAt": "2026-11-29T06:10:13.787Z",
+    "updatedAt": "2026-12-02T10:20:41.712Z",
     "history": [
       {
         "updatedAt": "2026-07-10T14:35:15.367Z",
@@ -1956,15 +1976,19 @@
   },
   "293266090": {
     "fid": "293266090",
-    "ign": "༄ ꪫ᚛ ꪫ᚛ ꪫ᚛",
+    "ign": "༄ ꪫ᚛A ꪫ᚛ i ꪫ᚛ ࿐",
     "originalIGN": "JOK3R",
     "status": "tracking",
-    "lastChecked": "2026-12-01T01:22:04.575Z",
+    "lastChecked": "2026-12-02T10:21:03.354Z",
     "townCenterLevel": 55,
     "state": 1789,
     "createdAt": "2026-10-06T13:00:32.160Z",
-    "updatedAt": "2026-12-01T01:22:04.575Z",
+    "updatedAt": "2026-12-02T10:21:03.355Z",
     "history": [
+      {
+        "updatedAt": "2026-12-02T10:21:03.355Z",
+        "ign": "༄ ꪫ᚛A ꪫ᚛ i ꪫ᚛ ࿐"
+      },
       {
         "updatedAt": "2026-12-01T01:22:04.575Z",
         "ign": "༄ ꪫ᚛ ꪫ᚛ ꪫ᚛"
@@ -2129,15 +2153,19 @@
   },
   "293577999": {
     "fid": "293577999",
-    "ign": "NFFC",
+    "ign": "Mandalorian",
     "originalIGN": "Nffc",
     "status": "tracking",
-    "lastChecked": "2026-12-01T01:22:05.490Z",
-    "townCenterLevel": 49,
+    "lastChecked": "2026-12-02T10:21:04.551Z",
+    "townCenterLevel": 50,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:24.755Z",
-    "updatedAt": "2026-12-01T01:22:05.491Z",
+    "updatedAt": "2026-12-02T10:21:04.551Z",
     "history": [
+      {
+        "updatedAt": "2026-12-02T10:21:04.551Z",
+        "ign": "Mandalorian"
+      },
       {
         "updatedAt": "2026-11-22T05:39:06.094Z",
         "ign": "NFFC"
@@ -2224,15 +2252,19 @@
   },
   "328353803": {
     "fid": "328353803",
-    "ign": "Lotso The Mime",
+    "ign": "Lotso",
     "originalIGN": "LotsoJunior",
     "status": "tracking",
-    "lastChecked": "2026-11-20T06:13:04.331Z",
+    "lastChecked": "2026-12-02T10:21:05.273Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-10T14:34:47.512Z",
-    "updatedAt": "2026-11-20T06:13:04.332Z",
+    "updatedAt": "2026-12-02T10:21:05.274Z",
     "history": [
+      {
+        "updatedAt": "2026-12-02T10:21:05.274Z",
+        "ign": "Lotso"
+      },
       {
         "updatedAt": "2026-11-06T19:08:55.198Z",
         "ign": "Lotso The Mime"
@@ -2249,15 +2281,19 @@
   },
   "359584596": {
     "fid": "359584596",
-    "ign": "NotYOSofty",
+    "ign": "Littleʕ·͡ᴥ፝֟·ʔY",
     "originalIGN": "EvilCookie",
     "status": "tracking",
-    "lastChecked": "2026-12-01T01:22:06.260Z",
+    "lastChecked": "2026-12-02T10:21:05.571Z",
     "townCenterLevel": 35,
     "state": 1892,
     "createdAt": "2026-10-06T12:54:02.216Z",
-    "updatedAt": "2026-12-01T01:22:06.260Z",
+    "updatedAt": "2026-12-02T10:21:05.572Z",
     "history": [
+      {
+        "updatedAt": "2026-12-02T10:21:05.572Z",
+        "ign": "Littleʕ·͡ᴥ፝֟·ʔY"
+      },
       {
         "updatedAt": "2026-11-26T07:20:04.039Z",
         "ign": "NotYOSofty"
