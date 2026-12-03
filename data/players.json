@@ -531,15 +531,19 @@
   },
   "290824741": {
     "fid": "290824741",
-    "ign": "Bibibop",
+    "ign": "Bibi 8",
     "originalIGN": "BiBiBop",
     "status": "tracking",
-    "lastChecked": "2026-11-19T06:26:01.919Z",
+    "lastChecked": "2026-12-03T14:41:04.242Z",
     "townCenterLevel": 50,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:26.854Z",
-    "updatedAt": "2026-11-19T06:26:01.919Z",
+    "updatedAt": "2026-12-03T14:41:04.242Z",
     "history": [
+      {
+        "updatedAt": "2026-12-03T14:41:04.242Z",
+        "ign": "Bibi 8"
+      },
       {
         "updatedAt": "2026-10-12T04:53:49.405Z",
         "ign": "Bibibop"
