@@ -381,11 +381,11 @@
     "ign": "JR 45",
     "originalIGN": "JR 44",
     "status": "tracking",
-    "lastChecked": "2026-11-29T20:03:43.005Z",
-    "townCenterLevel": 49,
+    "lastChecked": "2026-12-04T13:10:25.004Z",
+    "townCenterLevel": 50,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:54.442Z",
-    "updatedAt": "2026-11-29T20:03:43.006Z",
+    "updatedAt": "2026-12-04T13:10:25.004Z",
     "history": [
       {
         "updatedAt": "2026-10-02T21:05:54.334Z",
@@ -403,15 +403,19 @@
   },
   "290642434": {
     "fid": "290642434",
-    "ign": "Inu",
+    "ign": "ChewBarker",
     "originalIGN": "Shaggydog",
     "status": "tracking",
-    "lastChecked": "2026-11-23T06:21:08.178Z",
+    "lastChecked": "2026-12-04T13:10:25.198Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:20.324Z",
-    "updatedAt": "2026-11-23T06:21:08.179Z",
+    "updatedAt": "2026-12-04T13:10:25.199Z",
     "history": [
+      {
+        "updatedAt": "2026-12-04T13:10:25.199Z",
+        "ign": "ChewBarker"
+      },
       {
         "updatedAt": "2026-11-23T06:21:08.179Z",
         "ign": "Inu"
@@ -443,11 +447,11 @@
     "ign": "M᭄årå JåÐê ᥫ᭡",
     "originalIGN": "༺ ʟǟɖʏ ʍ ༻",
     "status": "tracking",
-    "lastChecked": "2026-12-02T10:20:32.259Z",
-    "townCenterLevel": 52,
+    "lastChecked": "2026-12-04T13:10:25.400Z",
+    "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:18.494Z",
-    "updatedAt": "2026-12-02T10:20:32.259Z",
+    "updatedAt": "2026-12-04T13:10:25.400Z",
     "history": [
       {
         "updatedAt": "2026-12-01T01:21:49.279Z",
@@ -903,11 +907,11 @@
     "ign": "Doxxx",
     "originalIGN": "Doxxx",
     "status": "tracking",
-    "lastChecked": "2026-12-02T10:20:35.166Z",
-    "townCenterLevel": 47,
+    "lastChecked": "2026-12-04T13:10:27.863Z",
+    "townCenterLevel": 48,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:25.223Z",
-    "updatedAt": "2026-12-02T10:20:35.166Z",
+    "updatedAt": "2026-12-04T13:10:27.863Z",
     "history": [
       {
         "updatedAt": "2026-07-10T14:35:25.688Z",
@@ -1980,15 +1984,19 @@
   },
   "293266090": {
     "fid": "293266090",
-    "ign": "༄ ꪫ᚛A ꪫ᚛ i ꪫ᚛ ࿐",
+    "ign": "༄ ꪫA ꪫ᚛ i ꪫ᚛ u࿐",
     "originalIGN": "JOK3R",
     "status": "tracking",
-    "lastChecked": "2026-12-02T10:21:03.354Z",
+    "lastChecked": "2026-12-04T13:11:00.877Z",
     "townCenterLevel": 55,
     "state": 1789,
     "createdAt": "2026-10-06T13:00:32.160Z",
-    "updatedAt": "2026-12-02T10:21:03.355Z",
+    "updatedAt": "2026-12-04T13:11:00.878Z",
     "history": [
+      {
+        "updatedAt": "2026-12-04T13:11:00.878Z",
+        "ign": "༄ ꪫA ꪫ᚛ i ꪫ᚛ u࿐"
+      },
       {
         "updatedAt": "2026-12-02T10:21:03.355Z",
         "ign": "༄ ꪫ᚛A ꪫ᚛ i ꪫ᚛ ࿐"
