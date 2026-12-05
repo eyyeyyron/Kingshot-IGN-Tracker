@@ -1697,11 +1697,11 @@
     "ign": "Sunny Climate",
     "originalIGN": "Sunny Climate",
     "status": "tracking",
-    "lastChecked": "2026-11-29T20:03:52.422Z",
-    "townCenterLevel": 52,
+    "lastChecked": "2026-12-05T06:35:12.680Z",
+    "townCenterLevel": 53,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:23.336Z",
-    "updatedAt": "2026-11-29T20:03:52.423Z",
+    "updatedAt": "2026-12-05T06:35:12.681Z",
     "history": [
       {
         "updatedAt": "2026-10-06T10:11:23.682Z",
@@ -2250,11 +2250,11 @@
     "ign": "Kizea",
     "originalIGN": "Kizea",
     "status": "tracking",
-    "lastChecked": "2026-12-01T01:22:05.860Z",
-    "townCenterLevel": 43,
+    "lastChecked": "2026-12-05T06:36:02.252Z",
+    "townCenterLevel": 44,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:18.187Z",
-    "updatedAt": "2026-12-01T01:22:05.861Z",
+    "updatedAt": "2026-12-05T06:36:02.254Z",
     "history": [
       {
         "updatedAt": "2026-07-10T14:35:18.651Z",
