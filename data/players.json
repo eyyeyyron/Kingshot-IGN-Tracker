@@ -259,15 +259,19 @@
   },
   "290530105": {
     "fid": "290530105",
-    "ign": "Nagha le Hutt",
+    "ign": "Nagharoth",
     "originalIGN": "Nagharoth#",
     "status": "tracking",
-    "lastChecked": "2026-12-02T10:20:31.054Z",
+    "lastChecked": "2026-12-06T19:59:39.803Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:19.605Z",
-    "updatedAt": "2026-12-02T10:20:31.055Z",
+    "updatedAt": "2026-12-06T19:59:39.804Z",
     "history": [
+      {
+        "updatedAt": "2026-12-06T19:59:39.804Z",
+        "ign": "Nagharoth"
+      },
       {
         "updatedAt": "2026-12-02T10:20:31.055Z",
         "ign": "Nagha le Hutt"
@@ -2032,15 +2036,19 @@
   },
   "293266090": {
     "fid": "293266090",
-    "ign": "༄ Adieu ࿐",
+    "ign": "J0k3R༄Farewell࿐",
     "originalIGN": "JOK3R",
     "status": "tracking",
-    "lastChecked": "2026-12-06T06:22:02.119Z",
+    "lastChecked": "2026-12-06T20:00:02.596Z",
     "townCenterLevel": 55,
     "state": 1789,
     "createdAt": "2026-10-06T13:00:32.160Z",
-    "updatedAt": "2026-12-06T06:22:02.119Z",
+    "updatedAt": "2026-12-06T20:00:02.597Z",
     "history": [
+      {
+        "updatedAt": "2026-12-06T20:00:02.597Z",
+        "ign": "J0k3R༄Farewell࿐"
+      },
       {
         "updatedAt": "2026-12-06T06:22:02.119Z",
         "ign": "༄ Adieu ࿐"
