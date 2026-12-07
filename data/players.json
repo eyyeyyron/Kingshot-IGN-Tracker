@@ -45,11 +45,11 @@
     "ign": "YapagacoppelNow",
     "originalIGN": "Thecamacho31",
     "status": "tracking",
-    "lastChecked": "2026-12-05T20:00:00.009Z",
-    "townCenterLevel": 49,
+    "lastChecked": "2026-12-07T06:50:29.424Z",
+    "townCenterLevel": 50,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:21.470Z",
-    "updatedAt": "2026-12-05T20:00:00.010Z",
+    "updatedAt": "2026-12-07T06:50:29.425Z",
     "history": [
       {
         "updatedAt": "2026-11-22T05:38:53.306Z",
@@ -551,15 +551,19 @@
   },
   "290824741": {
     "fid": "290824741",
-    "ign": "Bibi 8",
+    "ign": "Bibibop",
     "originalIGN": "BiBiBop",
     "status": "tracking",
-    "lastChecked": "2026-12-03T14:41:04.242Z",
+    "lastChecked": "2026-12-07T06:50:34.740Z",
     "townCenterLevel": 50,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:26.854Z",
-    "updatedAt": "2026-12-03T14:41:04.242Z",
+    "updatedAt": "2026-12-07T06:50:34.742Z",
     "history": [
+      {
+        "updatedAt": "2026-12-07T06:50:34.742Z",
+        "ign": "Bibibop"
+      },
       {
         "updatedAt": "2026-12-03T14:41:04.242Z",
         "ign": "Bibi 8"
