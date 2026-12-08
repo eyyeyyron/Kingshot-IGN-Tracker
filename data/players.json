@@ -311,11 +311,11 @@
     "ign": "《B》",
     "originalIGN": "《B》",
     "status": "tracking",
-    "lastChecked": "2026-12-06T06:21:22.365Z",
-    "townCenterLevel": 50,
+    "lastChecked": "2026-12-08T01:29:42.672Z",
+    "townCenterLevel": 51,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:24.179Z",
-    "updatedAt": "2026-12-06T06:21:22.366Z",
+    "updatedAt": "2026-12-08T01:29:42.673Z",
     "history": [
       {
         "updatedAt": "2026-12-06T06:21:22.366Z",
@@ -645,15 +645,19 @@
   },
   "290874773": {
     "fid": "290874773",
-    "ign": "Lotsoranma",
+    "ign": "MrsLotso",
     "originalIGN": "Lotso",
     "status": "tracking",
-    "lastChecked": "2026-12-02T10:20:33.469Z",
+    "lastChecked": "2026-12-08T01:29:44.395Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-08T10:44:05.621Z",
-    "updatedAt": "2026-12-02T10:20:33.469Z",
+    "updatedAt": "2026-12-08T01:29:44.396Z",
     "history": [
+      {
+        "updatedAt": "2026-12-08T01:29:44.396Z",
+        "ign": "MrsLotso"
+      },
       {
         "updatedAt": "2026-12-02T10:20:33.469Z",
         "ign": "Lotsoranma"
@@ -1412,11 +1416,11 @@
     "ign": "kk333kaushik",
     "originalIGN": "kk333kaushik",
     "status": "tracking",
-    "lastChecked": "2026-12-02T10:20:38.340Z",
-    "townCenterLevel": 46,
+    "lastChecked": "2026-12-08T01:29:48.197Z",
+    "townCenterLevel": 47,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:23.701Z",
-    "updatedAt": "2026-12-02T10:20:38.341Z",
+    "updatedAt": "2026-12-08T01:29:48.198Z",
     "history": [
       {
         "updatedAt": "2026-10-06T10:11:24.168Z",
@@ -2194,11 +2198,11 @@
     "ign": "拎吖罵",
     "originalIGN": "拎吖罵",
     "status": "tracking",
-    "lastChecked": "2026-11-15T18:36:03.754Z",
-    "townCenterLevel": 45,
+    "lastChecked": "2026-12-08T01:30:02.065Z",
+    "townCenterLevel": 46,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:16.790Z",
-    "updatedAt": "2026-11-15T18:36:03.755Z",
+    "updatedAt": "2026-12-08T01:30:02.065Z",
     "history": [
       {
         "updatedAt": "2026-07-10T14:35:17.254Z",
