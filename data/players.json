@@ -939,11 +939,11 @@
     "ign": "Doxxx",
     "originalIGN": "Doxxx",
     "status": "tracking",
-    "lastChecked": "2026-12-04T13:10:27.863Z",
-    "townCenterLevel": 48,
+    "lastChecked": "2026-12-08T23:15:09.769Z",
+    "townCenterLevel": 49,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:25.223Z",
-    "updatedAt": "2026-12-04T13:10:27.863Z",
+    "updatedAt": "2026-12-08T23:15:09.770Z",
     "history": [
       {
         "updatedAt": "2026-07-10T14:35:25.688Z",
@@ -1212,15 +1212,19 @@
   },
   "291856875": {
     "fid": "291856875",
-    "ign": "ᰔᩚɴᴀᴍɪᰔᩚ",
+    "ign": "ᰔᩚɴᴀᴍɪClauseᰔᩚ",
     "originalIGN": "Christy D Nami",
     "status": "tracking",
-    "lastChecked": "2026-12-06T06:21:28.491Z",
+    "lastChecked": "2026-12-08T23:15:11.813Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-08T15:48:08.154Z",
-    "updatedAt": "2026-12-06T06:21:28.491Z",
+    "updatedAt": "2026-12-08T23:15:11.813Z",
     "history": [
+      {
+        "updatedAt": "2026-12-08T23:15:11.813Z",
+        "ign": "ᰔᩚɴᴀᴍɪClauseᰔᩚ"
+      },
       {
         "updatedAt": "2026-12-06T06:21:28.491Z",
         "ign": "ᰔᩚɴᴀᴍɪᰔᩚ"
@@ -2233,15 +2237,19 @@
   },
   "293577999": {
     "fid": "293577999",
-    "ign": "NFFC",
+    "ign": "NaughtyElf",
     "originalIGN": "Nffc",
     "status": "tracking",
-    "lastChecked": "2026-12-06T06:22:03.384Z",
+    "lastChecked": "2026-12-08T23:16:00.592Z",
     "townCenterLevel": 50,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:24.755Z",
-    "updatedAt": "2026-12-06T06:22:03.385Z",
+    "updatedAt": "2026-12-08T23:16:00.594Z",
     "history": [
+      {
+        "updatedAt": "2026-12-08T23:16:00.594Z",
+        "ign": "NaughtyElf"
+      },
       {
         "updatedAt": "2026-12-06T06:22:03.385Z",
         "ign": "NFFC"
@@ -2322,11 +2330,11 @@
     "ign": "Kizea",
     "originalIGN": "Kizea",
     "status": "tracking",
-    "lastChecked": "2026-12-05T06:36:02.252Z",
-    "townCenterLevel": 44,
+    "lastChecked": "2026-12-08T23:16:01.013Z",
+    "townCenterLevel": 45,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:18.187Z",
-    "updatedAt": "2026-12-05T06:36:02.254Z",
+    "updatedAt": "2026-12-08T23:16:01.014Z",
     "history": [
       {
         "updatedAt": "2026-07-10T14:35:18.651Z",
