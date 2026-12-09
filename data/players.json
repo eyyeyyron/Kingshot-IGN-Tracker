@@ -259,15 +259,19 @@
   },
   "290530105": {
     "fid": "290530105",
-    "ign": "Nagharoth",
+    "ign": "Naghrinch",
     "originalIGN": "Nagharoth#",
     "status": "tracking",
-    "lastChecked": "2026-12-06T19:59:39.803Z",
+    "lastChecked": "2026-12-09T10:11:55.876Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:19.605Z",
-    "updatedAt": "2026-12-06T19:59:39.804Z",
+    "updatedAt": "2026-12-09T10:11:55.877Z",
     "history": [
+      {
+        "updatedAt": "2026-12-09T10:11:55.877Z",
+        "ign": "Naghrinch"
+      },
       {
         "updatedAt": "2026-12-06T19:59:39.804Z",
         "ign": "Nagharoth"
