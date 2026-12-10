@@ -694,15 +694,19 @@
   },
   "290955763": {
     "fid": "290955763",
-    "ign": "Elezard",
+    "ign": "JingleBella ꕤ᭄",
     "originalIGN": "Elezard",
     "status": "tracking",
-    "lastChecked": "2026-12-05T20:00:04.476Z",
+    "lastChecked": "2026-12-10T02:34:51.557Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-09T07:12:56.147Z",
-    "updatedAt": "2026-12-05T20:00:04.476Z",
+    "updatedAt": "2026-12-10T02:34:51.559Z",
     "history": [
+      {
+        "updatedAt": "2026-12-10T02:34:51.559Z",
+        "ign": "JingleBella ꕤ᭄"
+      },
       {
         "updatedAt": "2026-12-05T20:00:04.476Z",
         "ign": "Elezard"
@@ -2038,11 +2042,11 @@
     "ign": "JCGrange",
     "originalIGN": "JCGrange",
     "status": "tracking",
-    "lastChecked": "2026-10-28T04:37:59.050Z",
-    "townCenterLevel": 45,
+    "lastChecked": "2026-12-10T02:35:01.748Z",
+    "townCenterLevel": 46,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:24.590Z",
-    "updatedAt": "2026-10-28T04:37:59.051Z",
+    "updatedAt": "2026-12-10T02:35:01.748Z",
     "history": [
       {
         "updatedAt": "2026-10-06T10:11:24.946Z",
