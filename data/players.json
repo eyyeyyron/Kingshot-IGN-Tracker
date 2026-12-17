@@ -315,11 +315,11 @@
     "ign": "《B》",
     "originalIGN": "《B》",
     "status": "tracking",
-    "lastChecked": "2026-12-08T01:29:42.672Z",
-    "townCenterLevel": 51,
+    "lastChecked": "2026-12-17T04:59:14.780Z",
+    "townCenterLevel": 52,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:24.179Z",
-    "updatedAt": "2026-12-08T01:29:42.673Z",
+    "updatedAt": "2026-12-17T04:59:14.780Z",
     "history": [
       {
         "updatedAt": "2026-12-06T06:21:22.366Z",
@@ -1135,15 +1135,19 @@
   },
   "291824155": {
     "fid": "291824155",
-    "ign": "༄ᶦᵅᶬ᭄ѕhιкElf࿐",
+    "ign": "༄ᶦᵅᶬ᭄ѕhιкα࿐",
     "originalIGN": "Shika",
     "status": "tracking",
-    "lastChecked": "2026-12-05T20:00:06.965Z",
+    "lastChecked": "2026-12-17T04:59:20.412Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-08T12:11:49.258Z",
-    "updatedAt": "2026-12-05T20:00:06.966Z",
+    "updatedAt": "2026-12-17T04:59:20.412Z",
     "history": [
+      {
+        "updatedAt": "2026-12-17T04:59:20.412Z",
+        "ign": "༄ᶦᵅᶬ᭄ѕhιкα࿐"
+      },
       {
         "updatedAt": "2026-12-05T20:00:06.966Z",
         "ign": "༄ᶦᵅᶬ᭄ѕhιкElf࿐"
