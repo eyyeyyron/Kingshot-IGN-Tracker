@@ -562,11 +562,11 @@
     "ign": "Bibibop",
     "originalIGN": "BiBiBop",
     "status": "tracking",
-    "lastChecked": "2026-12-07T06:50:34.740Z",
-    "townCenterLevel": 50,
+    "lastChecked": "2026-12-20T16:58:43.988Z",
+    "townCenterLevel": 51,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:26.854Z",
-    "updatedAt": "2026-12-07T06:50:34.742Z",
+    "updatedAt": "2026-12-20T16:58:43.989Z",
     "history": [
       {
         "updatedAt": "2026-12-07T06:50:34.742Z",
@@ -2068,15 +2068,19 @@
   },
   "293266090": {
     "fid": "293266090",
-    "ign": "༄J0k3R࿐",
+    "ign": "Good Bye",
     "originalIGN": "JOK3R",
     "status": "tracking",
-    "lastChecked": "2026-12-19T16:40:03.330Z",
+    "lastChecked": "2026-12-20T16:59:00.999Z",
     "townCenterLevel": 55,
     "state": 1789,
     "createdAt": "2026-10-06T13:00:32.160Z",
-    "updatedAt": "2026-12-19T16:40:03.330Z",
+    "updatedAt": "2026-12-20T16:59:01.000Z",
     "history": [
+      {
+        "updatedAt": "2026-12-20T16:59:01.000Z",
+        "ign": "Good Bye"
+      },
       {
         "updatedAt": "2026-12-19T16:40:03.330Z",
         "ign": "༄J0k3R࿐"
