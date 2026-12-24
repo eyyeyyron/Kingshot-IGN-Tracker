@@ -241,11 +241,11 @@
     "ign": "ViKing",
     "originalIGN": "ViKing",
     "status": "tracking",
-    "lastChecked": "2026-11-16T05:21:28.910Z",
-    "townCenterLevel": 35,
+    "lastChecked": "2026-12-24T05:16:36.750Z",
+    "townCenterLevel": 36,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:46.727Z",
-    "updatedAt": "2026-11-16T05:21:28.911Z",
+    "updatedAt": "2026-12-24T05:16:36.751Z",
     "history": [
       {
         "updatedAt": "2026-07-10T15:05:51.868Z",
@@ -864,11 +864,11 @@
     "ign": "hamburguesa",
     "originalIGN": "hamburguesa",
     "status": "tracking",
-    "lastChecked": "2026-11-29T06:10:06.372Z",
-    "townCenterLevel": 45,
+    "lastChecked": "2026-12-24T05:16:40.430Z",
+    "townCenterLevel": 46,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:17.721Z",
-    "updatedAt": "2026-11-29T06:10:06.373Z",
+    "updatedAt": "2026-12-24T05:16:40.431Z",
     "history": [
       {
         "updatedAt": "2026-07-10T14:35:18.185Z",
@@ -2068,15 +2068,19 @@
   },
   "293266090": {
     "fid": "293266090",
-    "ign": "Good Bye",
+    "ign": "︶︿︶",
     "originalIGN": "JOK3R",
     "status": "tracking",
-    "lastChecked": "2026-12-20T16:59:00.999Z",
+    "lastChecked": "2026-12-24T05:17:03.219Z",
     "townCenterLevel": 55,
     "state": 1789,
     "createdAt": "2026-10-06T13:00:32.160Z",
-    "updatedAt": "2026-12-20T16:59:01.000Z",
+    "updatedAt": "2026-12-24T05:17:03.220Z",
     "history": [
+      {
+        "updatedAt": "2026-12-24T05:17:03.220Z",
+        "ign": "︶︿︶"
+      },
       {
         "updatedAt": "2026-12-20T16:59:01.000Z",
         "ign": "Good Bye"
