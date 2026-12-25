@@ -559,15 +559,19 @@
   },
   "290824741": {
     "fid": "290824741",
-    "ign": "Bibibop",
+    "ign": "BibiChristmas",
     "originalIGN": "BiBiBop",
     "status": "tracking",
-    "lastChecked": "2026-12-20T16:58:43.988Z",
+    "lastChecked": "2026-12-25T04:59:53.144Z",
     "townCenterLevel": 51,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:26.854Z",
-    "updatedAt": "2026-12-20T16:58:43.989Z",
+    "updatedAt": "2026-12-25T04:59:53.144Z",
     "history": [
+      {
+        "updatedAt": "2026-12-25T04:59:53.144Z",
+        "ign": "BibiChristmas"
+      },
       {
         "updatedAt": "2026-12-07T06:50:34.742Z",
         "ign": "Bibibop"
@@ -1109,11 +1113,11 @@
     "ign": "ARMORTECH",
     "originalIGN": "OtenDakoBiko",
     "status": "tracking",
-    "lastChecked": "2026-12-19T04:19:05.949Z",
-    "townCenterLevel": 47,
+    "lastChecked": "2026-12-25T04:59:55.812Z",
+    "townCenterLevel": 48,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:16.324Z",
-    "updatedAt": "2026-12-19T04:19:05.950Z",
+    "updatedAt": "2026-12-25T04:59:55.812Z",
     "history": [
       {
         "updatedAt": "2026-07-19T15:34:27.068Z",
@@ -2068,15 +2072,19 @@
   },
   "293266090": {
     "fid": "293266090",
-    "ign": "︶︿︶",
+    "ign": "︶︿︶ J0k3R",
     "originalIGN": "JOK3R",
     "status": "tracking",
-    "lastChecked": "2026-12-24T05:17:03.219Z",
+    "lastChecked": "2026-12-25T05:00:01.289Z",
     "townCenterLevel": 55,
     "state": 1789,
     "createdAt": "2026-10-06T13:00:32.160Z",
-    "updatedAt": "2026-12-24T05:17:03.220Z",
+    "updatedAt": "2026-12-25T05:00:01.290Z",
     "history": [
+      {
+        "updatedAt": "2026-12-25T05:00:01.290Z",
+        "ign": "︶︿︶ J0k3R"
+      },
       {
         "updatedAt": "2026-12-24T05:17:03.220Z",
         "ign": "︶︿︶"
