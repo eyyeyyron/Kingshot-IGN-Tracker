@@ -710,15 +710,19 @@
   },
   "290955763": {
     "fid": "290955763",
-    "ign": "JingleBella ꕤ᭄",
+    "ign": "Eléclair",
     "originalIGN": "Elezard",
     "status": "tracking",
-    "lastChecked": "2026-12-10T02:34:51.557Z",
+    "lastChecked": "2026-12-27T17:51:56.241Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-09T07:12:56.147Z",
-    "updatedAt": "2026-12-10T02:34:51.559Z",
+    "updatedAt": "2026-12-27T17:51:56.243Z",
     "history": [
+      {
+        "updatedAt": "2026-12-27T17:51:56.243Z",
+        "ign": "Eléclair"
+      },
       {
         "updatedAt": "2026-12-10T02:34:51.559Z",
         "ign": "JingleBella ꕤ᭄"
