@@ -134,15 +134,19 @@
   },
   "289891527": {
     "fid": "289891527",
-    "ign": "Drahtesel",
+    "ign": "Stresel",
     "originalIGN": "Esel",
     "status": "tracking",
-    "lastChecked": "2026-12-02T10:20:29.836Z",
+    "lastChecked": "2026-12-28T22:05:18.790Z",
     "townCenterLevel": 50,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:15.370Z",
-    "updatedAt": "2026-12-02T10:20:29.837Z",
+    "updatedAt": "2026-12-28T22:05:18.791Z",
     "history": [
+      {
+        "updatedAt": "2026-12-28T22:05:18.791Z",
+        "ign": "Stresel"
+      },
       {
         "updatedAt": "2026-11-24T08:54:17.225Z",
         "ign": "Drahtesel"
@@ -319,11 +323,11 @@
     "ign": "୨ৎ ʙᴀᴋʟᴀᴠᴀ ୨ৎ",
     "originalIGN": "《B》",
     "status": "tracking",
-    "lastChecked": "2026-12-28T05:13:41.295Z",
-    "townCenterLevel": 53,
+    "lastChecked": "2026-12-28T22:05:20.212Z",
+    "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:24.179Z",
-    "updatedAt": "2026-12-28T05:13:41.296Z",
+    "updatedAt": "2026-12-28T22:05:20.213Z",
     "history": [
       {
         "updatedAt": "2026-12-28T05:13:41.296Z",
@@ -578,11 +582,11 @@
     "ign": "BibiChristmas",
     "originalIGN": "BiBiBop",
     "status": "tracking",
-    "lastChecked": "2026-12-25T04:59:53.144Z",
-    "townCenterLevel": 51,
+    "lastChecked": "2026-12-28T22:05:21.764Z",
+    "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:26.854Z",
-    "updatedAt": "2026-12-25T04:59:53.144Z",
+    "updatedAt": "2026-12-28T22:05:21.764Z",
     "history": [
       {
         "updatedAt": "2026-12-25T04:59:53.144Z",
@@ -1087,11 +1091,11 @@
     "ign": "immererster",
     "originalIGN": "immererster",
     "status": "tracking",
-    "lastChecked": "2026-12-02T10:20:36.162Z",
-    "townCenterLevel": 47,
+    "lastChecked": "2026-12-28T22:05:24.798Z",
+    "townCenterLevel": 52,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:27.322Z",
-    "updatedAt": "2026-12-02T10:20:36.162Z",
+    "updatedAt": "2026-12-28T22:05:24.799Z",
     "history": [
       {
         "updatedAt": "2026-07-10T15:06:00.951Z",
@@ -1133,11 +1137,11 @@
     "ign": "ARMORTECH",
     "originalIGN": "OtenDakoBiko",
     "status": "tracking",
-    "lastChecked": "2026-12-25T04:59:55.812Z",
-    "townCenterLevel": 48,
+    "lastChecked": "2026-12-28T22:05:25.222Z",
+    "townCenterLevel": 49,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:16.324Z",
-    "updatedAt": "2026-12-25T04:59:55.812Z",
+    "updatedAt": "2026-12-28T22:05:25.223Z",
     "history": [
       {
         "updatedAt": "2026-07-19T15:34:27.068Z",
@@ -1688,11 +1692,11 @@
     "ign": "Devon",
     "originalIGN": "Devon",
     "status": "tracking",
-    "lastChecked": "2026-10-06T10:11:22.987Z",
-    "townCenterLevel": 45,
+    "lastChecked": "2026-12-28T22:05:28.548Z",
+    "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:22.537Z",
-    "updatedAt": "2026-10-06T10:11:22.988Z",
+    "updatedAt": "2026-12-28T22:05:28.548Z",
     "history": [
       {
         "updatedAt": "2026-10-06T10:11:22.987Z",
@@ -1784,11 +1788,11 @@
     "ign": "Creepy Toaster",
     "originalIGN": "Toaster",
     "status": "tracking",
-    "lastChecked": "2026-11-02T05:19:48.653Z",
-    "townCenterLevel": 50,
+    "lastChecked": "2026-12-28T22:05:29.452Z",
+    "townCenterLevel": 52,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:22.990Z",
-    "updatedAt": "2026-11-02T05:19:48.654Z",
+    "updatedAt": "2026-12-28T22:05:29.452Z",
     "history": [
       {
         "updatedAt": "2026-10-24T03:45:07.994Z",
@@ -2301,15 +2305,19 @@
   },
   "293577999": {
     "fid": "293577999",
-    "ign": "NFFC",
+    "ign": "ChocEclair",
     "originalIGN": "Nffc",
     "status": "tracking",
-    "lastChecked": "2026-12-27T04:48:03.868Z",
+    "lastChecked": "2026-12-28T22:06:01.723Z",
     "townCenterLevel": 50,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:24.755Z",
-    "updatedAt": "2026-12-27T04:48:03.869Z",
+    "updatedAt": "2026-12-28T22:06:01.724Z",
     "history": [
+      {
+        "updatedAt": "2026-12-28T22:06:01.724Z",
+        "ign": "ChocEclair"
+      },
       {
         "updatedAt": "2026-12-27T04:48:03.869Z",
         "ign": "NFFC"
