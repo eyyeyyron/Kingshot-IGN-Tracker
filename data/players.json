@@ -427,15 +427,19 @@
   },
   "290642434": {
     "fid": "290642434",
-    "ign": "Inu",
+    "ign": "Ube Hopia",
     "originalIGN": "Shaggydog",
     "status": "tracking",
-    "lastChecked": "2026-12-06T06:21:23.195Z",
+    "lastChecked": "2026-12-29T06:19:28.441Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:20.324Z",
-    "updatedAt": "2026-12-06T06:21:23.197Z",
+    "updatedAt": "2026-12-29T06:19:28.442Z",
     "history": [
+      {
+        "updatedAt": "2026-12-29T06:19:28.442Z",
+        "ign": "Ube Hopia"
+      },
       {
         "updatedAt": "2026-12-06T06:21:23.197Z",
         "ign": "Inu"
