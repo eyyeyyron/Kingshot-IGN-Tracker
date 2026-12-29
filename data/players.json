@@ -427,15 +427,19 @@
   },
   "290642434": {
     "fid": "290642434",
-    "ign": "Ube Hopia",
+    "ign": "Hopia InUbe",
     "originalIGN": "Shaggydog",
     "status": "tracking",
-    "lastChecked": "2026-12-29T06:19:28.441Z",
+    "lastChecked": "2026-12-29T19:42:46.425Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:20.324Z",
-    "updatedAt": "2026-12-29T06:19:28.442Z",
+    "updatedAt": "2026-12-29T19:42:46.426Z",
     "history": [
+      {
+        "updatedAt": "2026-12-29T19:42:46.426Z",
+        "ign": "Hopia InUbe"
+      },
       {
         "updatedAt": "2026-12-29T06:19:28.442Z",
         "ign": "Ube Hopia"
@@ -2090,11 +2094,11 @@
     "ign": "JCGrange",
     "originalIGN": "JCGrange",
     "status": "tracking",
-    "lastChecked": "2026-12-26T17:28:02.204Z",
-    "townCenterLevel": 49,
+    "lastChecked": "2026-12-29T19:43:02.864Z",
+    "townCenterLevel": 50,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:24.590Z",
-    "updatedAt": "2026-12-26T17:28:02.204Z",
+    "updatedAt": "2026-12-29T19:43:02.865Z",
     "history": [
       {
         "updatedAt": "2026-10-06T10:11:24.946Z",
