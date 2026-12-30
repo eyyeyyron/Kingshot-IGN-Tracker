@@ -263,15 +263,19 @@
   },
   "290530105": {
     "fid": "290530105",
-    "ign": "Nagharoth",
+    "ign": "Pineapple Pizza",
     "originalIGN": "Nagharoth#",
     "status": "tracking",
-    "lastChecked": "2026-12-27T04:47:20.494Z",
+    "lastChecked": "2026-12-30T23:21:35.684Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:19.605Z",
-    "updatedAt": "2026-12-27T04:47:20.495Z",
+    "updatedAt": "2026-12-30T23:21:35.685Z",
     "history": [
+      {
+        "updatedAt": "2026-12-30T23:21:35.685Z",
+        "ign": "Pineapple Pizza"
+      },
       {
         "updatedAt": "2026-12-27T04:47:20.495Z",
         "ign": "Nagharoth"
@@ -1145,11 +1149,11 @@
     "ign": "ARMORTECH",
     "originalIGN": "OtenDakoBiko",
     "status": "tracking",
-    "lastChecked": "2026-12-28T22:05:25.222Z",
-    "townCenterLevel": 49,
+    "lastChecked": "2026-12-30T23:21:41.105Z",
+    "townCenterLevel": 50,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:16.324Z",
-    "updatedAt": "2026-12-28T22:05:25.223Z",
+    "updatedAt": "2026-12-30T23:21:41.105Z",
     "history": [
       {
         "updatedAt": "2026-07-19T15:34:27.068Z",
@@ -2108,15 +2112,19 @@
   },
   "293266090": {
     "fid": "293266090",
-    "ign": "︶︿︶ J0k3R",
+    "ign": "Free RSS",
     "originalIGN": "JOK3R",
     "status": "tracking",
-    "lastChecked": "2026-12-25T05:00:01.289Z",
+    "lastChecked": "2026-12-30T23:22:01.202Z",
     "townCenterLevel": 55,
     "state": 1789,
     "createdAt": "2026-10-06T13:00:32.160Z",
-    "updatedAt": "2026-12-25T05:00:01.290Z",
+    "updatedAt": "2026-12-30T23:22:01.203Z",
     "history": [
+      {
+        "updatedAt": "2026-12-30T23:22:01.203Z",
+        "ign": "Free RSS"
+      },
       {
         "updatedAt": "2026-12-25T05:00:01.290Z",
         "ign": "︶︿︶ J0k3R"
