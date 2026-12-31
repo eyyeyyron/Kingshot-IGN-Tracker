@@ -2024,11 +2024,11 @@
     "ign": "riwoo",
     "originalIGN": "riwoo",
     "status": "tracking",
-    "lastChecked": "2026-12-13T04:01:03.134Z",
-    "townCenterLevel": 49,
+    "lastChecked": "2026-12-31T05:28:01.952Z",
+    "townCenterLevel": 50,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:21.954Z",
-    "updatedAt": "2026-12-13T04:01:03.135Z",
+    "updatedAt": "2026-12-31T05:28:01.953Z",
     "history": [
       {
         "updatedAt": "2026-07-19T07:51:42.427Z",
@@ -2112,15 +2112,19 @@
   },
   "293266090": {
     "fid": "293266090",
-    "ign": "Free RSS",
+    "ign": "J0k3R",
     "originalIGN": "JOK3R",
     "status": "tracking",
-    "lastChecked": "2026-12-30T23:22:01.202Z",
+    "lastChecked": "2026-12-31T05:28:02.688Z",
     "townCenterLevel": 55,
     "state": 1789,
     "createdAt": "2026-10-06T13:00:32.160Z",
-    "updatedAt": "2026-12-30T23:22:01.203Z",
+    "updatedAt": "2026-12-31T05:28:02.689Z",
     "history": [
+      {
+        "updatedAt": "2026-12-31T05:28:02.689Z",
+        "ign": "J0k3R"
+      },
       {
         "updatedAt": "2026-12-30T23:22:01.203Z",
         "ign": "Free RSS"
