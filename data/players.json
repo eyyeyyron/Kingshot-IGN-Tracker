@@ -1838,11 +1838,11 @@
     "ign": "duc de la Boétie",
     "originalIGN": "duc de la Boétie",
     "status": "tracking",
-    "lastChecked": "2026-12-25T18:27:26.099Z",
-    "townCenterLevel": 51,
+    "lastChecked": "2027-01-01T05:48:36.209Z",
+    "townCenterLevel": 52,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:14.904Z",
-    "updatedAt": "2026-12-25T18:27:26.100Z",
+    "updatedAt": "2027-01-01T05:48:36.210Z",
     "history": [
       {
         "updatedAt": "2026-07-10T14:35:15.367Z",
@@ -2112,15 +2112,19 @@
   },
   "293266090": {
     "fid": "293266090",
-    "ign": "J0k3R",
+    "ign": "Fjcjfufurfjvjf",
     "originalIGN": "JOK3R",
     "status": "tracking",
-    "lastChecked": "2026-12-31T05:28:02.688Z",
+    "lastChecked": "2027-01-01T05:49:04.204Z",
     "townCenterLevel": 55,
     "state": 1789,
     "createdAt": "2026-10-06T13:00:32.160Z",
-    "updatedAt": "2026-12-31T05:28:02.689Z",
+    "updatedAt": "2027-01-01T05:49:04.205Z",
     "history": [
+      {
+        "updatedAt": "2027-01-01T05:49:04.205Z",
+        "ign": "Fjcjfufurfjvjf"
+      },
       {
         "updatedAt": "2026-12-31T05:28:02.689Z",
         "ign": "J0k3R"
