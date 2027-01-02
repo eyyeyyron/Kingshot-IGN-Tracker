@@ -263,15 +263,19 @@
   },
   "290530105": {
     "fid": "290530105",
-    "ign": "Pineapple Pizza",
+    "ign": "Nagharoth",
     "originalIGN": "Nagharoth#",
     "status": "tracking",
-    "lastChecked": "2026-12-30T23:21:35.684Z",
+    "lastChecked": "2027-01-02T17:58:21.130Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:19.605Z",
-    "updatedAt": "2026-12-30T23:21:35.685Z",
+    "updatedAt": "2027-01-02T17:58:21.131Z",
     "history": [
+      {
+        "updatedAt": "2027-01-02T17:58:21.131Z",
+        "ign": "Nagharoth"
+      },
       {
         "updatedAt": "2026-12-30T23:21:35.685Z",
         "ign": "Pineapple Pizza"
@@ -484,15 +488,19 @@
   },
   "290677636": {
     "fid": "290677636",
-    "ign": "M᭄σσɳ૮αҡε ᥫ᭡",
+    "ign": "ʚɞ Lαԃყ M᭄ ᥫ᭡",
     "originalIGN": "༺ ʟǟɖʏ ʍ ༻",
     "status": "tracking",
-    "lastChecked": "2026-12-28T05:13:42.162Z",
+    "lastChecked": "2027-01-02T17:58:22.095Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-10-06T10:11:18.494Z",
-    "updatedAt": "2026-12-28T05:13:42.162Z",
+    "updatedAt": "2027-01-02T17:58:22.096Z",
     "history": [
+      {
+        "updatedAt": "2027-01-02T17:58:22.096Z",
+        "ign": "ʚɞ Lαԃყ M᭄ ᥫ᭡"
+      },
       {
         "updatedAt": "2026-12-28T05:13:42.162Z",
         "ign": "M᭄σσɳ૮αҡε ᥫ᭡"
@@ -734,15 +742,19 @@
   },
   "290955763": {
     "fid": "290955763",
-    "ign": "Eléclair",
+    "ign": "Elezard",
     "originalIGN": "Elezard",
     "status": "tracking",
-    "lastChecked": "2026-12-27T17:51:56.241Z",
+    "lastChecked": "2027-01-02T17:58:23.230Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-09T07:12:56.147Z",
-    "updatedAt": "2026-12-27T17:51:56.243Z",
+    "updatedAt": "2027-01-02T17:58:23.230Z",
     "history": [
+      {
+        "updatedAt": "2027-01-02T17:58:23.230Z",
+        "ign": "Elezard"
+      },
       {
         "updatedAt": "2026-12-27T17:51:56.243Z",
         "ign": "Eléclair"
@@ -1175,15 +1187,19 @@
   },
   "291824155": {
     "fid": "291824155",
-    "ign": "༄ˡᵒᶜ᭄ѕhιкα࿐",
+    "ign": "༄ᶦᵅᶬ᭄ѕhιкα࿐",
     "originalIGN": "Shika",
     "status": "tracking",
-    "lastChecked": "2026-12-19T16:39:49.896Z",
+    "lastChecked": "2027-01-02T17:58:25.708Z",
     "townCenterLevel": 55,
     "state": 1892,
     "createdAt": "2026-07-08T12:11:49.258Z",
-    "updatedAt": "2026-12-19T16:39:49.897Z",
+    "updatedAt": "2027-01-02T17:58:25.708Z",
     "history": [
+      {
+        "updatedAt": "2027-01-02T17:58:25.708Z",
+        "ign": "༄ᶦᵅᶬ᭄ѕhιкα࿐"
+      },
       {
         "updatedAt": "2026-12-19T16:39:49.897Z",
         "ign": "༄ˡᵒᶜ᭄ѕhιкα࿐"
@@ -2333,15 +2349,19 @@
   },
   "293577999": {
     "fid": "293577999",
-    "ign": "ChocEclair",
+    "ign": "NFFC",
     "originalIGN": "Nffc",
     "status": "tracking",
-    "lastChecked": "2026-12-28T22:06:01.723Z",
+    "lastChecked": "2027-01-02T17:59:04.010Z",
     "townCenterLevel": 50,
     "state": 1892,
     "createdAt": "2026-07-10T14:35:24.755Z",
-    "updatedAt": "2026-12-28T22:06:01.724Z",
+    "updatedAt": "2027-01-02T17:59:04.011Z",
     "history": [
+      {
+        "updatedAt": "2027-01-02T17:59:04.011Z",
+        "ign": "NFFC"
+      },
       {
         "updatedAt": "2026-12-28T22:06:01.724Z",
         "ign": "ChocEclair"
