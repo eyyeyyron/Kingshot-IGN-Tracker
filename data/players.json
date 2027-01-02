@@ -2112,15 +2112,19 @@
   },
   "293266090": {
     "fid": "293266090",
-    "ign": "Fjcjfufurfjvjf",
+    "ign": "J0k3R",
     "originalIGN": "JOK3R",
     "status": "tracking",
-    "lastChecked": "2027-01-01T05:49:04.204Z",
+    "lastChecked": "2027-01-02T05:16:02.010Z",
     "townCenterLevel": 55,
     "state": 1789,
     "createdAt": "2026-10-06T13:00:32.160Z",
-    "updatedAt": "2027-01-01T05:49:04.205Z",
+    "updatedAt": "2027-01-02T05:16:02.011Z",
     "history": [
+      {
+        "updatedAt": "2027-01-02T05:16:02.011Z",
+        "ign": "J0k3R"
+      },
       {
         "updatedAt": "2027-01-01T05:49:04.205Z",
         "ign": "Fjcjfufurfjvjf"
